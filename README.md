@@ -95,7 +95,7 @@ MIT -- see [LICENSE](./LICENSE).
 
 ## Built By
 
-**Hamza Shahbaz** -- Founder of [Devturn](https://devturn.com), senior web developer with 13+ years building for the web. Currently focused on AI systems, Shopify, and the infrastructure where code meets conversion.
+**Hamza Shahbaz** -- Senior web developer with 13+ years building for the web. Currently focused on AI systems, Shopify, and the infrastructure where code meets conversion.
 
 - Website: [hamzashahbaz.com](https://hamzashahbaz.com)
 - GitHub: [@hamzashahbaz](https://github.com/hamzashahbaz)
